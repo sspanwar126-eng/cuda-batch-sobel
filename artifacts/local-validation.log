@@ -1,0 +1,6 @@
+CUDA Batch Sobel - local validation summary
+Input: 160 grayscale PGM images, 256 x 256 (10,485,760 bytes).
+CPU reference output: 160 Sobel edge maps, 256 x 256 (10,485,760 bytes).
+CPU validation: PASS for all 10,485,760 output pixels.
+CUDA execution: NOT RUN locally; CUDA Toolkit / nvcc is unavailable.
+Run build.ps1 on the CUDA lab GPU to capture required GPU execution evidence.

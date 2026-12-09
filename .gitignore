@@ -1,0 +1,8 @@
+bin/
+obj/
+*.user
+*.suo
+work/
+outputs/
+data/output/*.pgm
+!data/output/.gitkeep
